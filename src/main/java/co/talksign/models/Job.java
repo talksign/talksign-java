@@ -4,7 +4,7 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.databind.JsonNode;
 import java.time.Instant;
 
-/** An async task ({@code sign_video}, {@code captions}, {@code sign_morph}). */
+/** An async task ({@code sign_video}, {@code captions}, {@code morph}). */
 public class Job {
     public String id;
     public String object;
